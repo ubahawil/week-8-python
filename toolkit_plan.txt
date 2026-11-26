@@ -1,0 +1,18 @@
+PERSONAL MINI-TOOLKIT PLAN
+
+1. Chosen Tools and Descriptions:
+   - To-Do List: Lets the user add tasks, view current tasks, or clear completed tasks during the session.
+   - Pass / Fail Checker: Checks a learner's score and tells them whether they passed or failed.
+   - Countdown Timer: Counts down from a chosen starting number to 1 using a loop.
+
+2. Exact Menu Text:
+   === PERSONAL MINI-TOOLKIT ===
+   1. To-Do List
+   2. Pass / Fail Checker
+   3. Countdown Timer
+   4. Quit
+
+3. Concepts Used by Each Tool:
+   - To-Do List: list (that changes while running), conditionals (if/elif/else), f-strings
+   - Pass / Fail Checker: conditionals (if/else), f-strings
+   - Countdown Timer: loop (while loop), f-strings
